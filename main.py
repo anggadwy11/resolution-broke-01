@@ -2,10 +2,9 @@
 
 import os
 
-LINE = (
-    "Day two: my resolution was no cake, so I ate a salad first and "
-    "called the cake a reward — the diet didn't break, it negotiated."
-)
+RESOLUTION = "Day two: my resolution was no cake, so I ate a salad first and "
+EXCUSE = "called the cake a reward — the diet didn't break, it negotiated."
+LINE = RESOLUTION + EXCUSE
 
 
 def main() -> None:
